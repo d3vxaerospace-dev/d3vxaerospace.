@@ -56,7 +56,7 @@ export const About: React.FC = () => {
   }, []);
 
   const teamMembers = [
-    "Kunal Mehta", "Vikram Dash", "Rahul Malhotra", 
+    "Sai Chiranjit", "Vikram Dash", "Rahul Malhotra", 
     "Siddharth Sharma", "Aman Singh", "Nikhil Chatterjee",
     "Deepak Mishra", "Saurabh Jain", "Manish Pandey", 
     "Ankit Mahanty", "Harsh Vardhan", "Puneet Bansal"
@@ -93,7 +93,7 @@ export const About: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
           {/* Executive Team (CTO) */}
           <div className="leadership-tier glass p-8 md:p-10 rounded-[24px] border border-white/10 text-center transition-all duration-700 hover:bg-white/[0.06] group">
-            <div className="text-white/50 text-[9px] tracking-[0.4em] uppercase font-bold mb-3 font-display">Executive Team</div>
+            <div className="text-white/50 text-[9px] tracking-[0.4em] uppercase font-bold mb-3 font-display">Executive </div>
             <h4 className="font-display text-xl md:text-2xl font-bold tracking-tight text-white mb-2 group-hover:scale-[1.02] transition-transform duration-500">Sashwat Mishra</h4>
             <p className="text-white/80 text-[9px] uppercase tracking-[0.2em] font-light">Co-Founder & CTO</p>
           </div>
